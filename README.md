@@ -12,6 +12,8 @@ Server-side validation of listings and reviews with Joi
 Persistent sessions stored in MongoDB
 Flash messages and custom error page
 Toggle to show the 18% GST label next to prices
+
+
 Tech Stack
 Layer	Technology
 Backend	Node.js, Express 5
